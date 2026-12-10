@@ -15,7 +15,6 @@ echo "Güncelleme varsa uyarılır; kurulum/güncelleme kararını siz verirsini
 "$ROOT_DIR/rectangle/install.sh"
 "$ROOT_DIR/alttab/install.sh"
 "$ROOT_DIR/maccy/install.sh"
-"$ROOT_DIR/command-x/install.sh"
 "$ROOT_DIR/linearmouse/install.sh"
 "$ROOT_DIR/keepingyouawake/install.sh"
 

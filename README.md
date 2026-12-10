@@ -12,8 +12,7 @@ Her araç kendi klasöründedir; isterseniz tek tek, isterseniz ana kurucuyla he
 | `strata-files/` | **Strata Files** | Hızlı yerel dosya gezgini (Finder alternatifi) | Yerleşik (`tr.lproj`) |
 | `rectangle/` | **Rectangle** | Windows ekran bölme / Snap | Yerleşik (`tr.lproj`) |
 | `alttab/` | **AltTab** | Birebir Windows `Alt+Tab` pencere önizleme | Yerleşik |
-| `maccy/` | **Maccy** | Windows `Win+V` pano geçmişi | Yerleşik |
-| `command-x/` | **Command X** | Finder'da gerçek `Cmd+X` dosya kes-yapıştır | Menü aracı |
+| `maccy/` | **Maccy** | Windows `Win+V` pano geçmişi | Yerleşik (`tr.lproj`) |
 | `linearmouse/` | **LinearMouse** | Harici farede Windows kaydırma ve ivmesiz imleç | Yerleşik (`tr.lproj`) |
 | `keepingyouawake/` | **KeepingYouAwake** | Amphetamine yerine tek tıkla uykuyu engelleme + süre seçimi | Yerleşik (`tr.lproj`) |
 | `windows-ayarlari/` | **Windows Ayarları** | WTaskbar Win10 düzeni + Finder + başlık çubuğu Doldur | Betik |
@@ -68,4 +67,3 @@ oluşturmanız yeterlidir. `wtaskbar-tr/scripts/bundle.sh` bu sertifikayı otoma
 - [p0deje/Maccy](https://github.com/p0deje/Maccy) (MIT)
 - [linearmouse/linearmouse](https://github.com/linearmouse/linearmouse) (MIT)
 - [newmarcel/KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) (MIT)
-- [Command X](https://sindresorhus.com/command-x) (Sindre Sorhus)
