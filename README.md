@@ -11,7 +11,6 @@ Her araç kendi klasöründedir; isterseniz tek tek, isterseniz ana kurucuyla he
 | `wtaskbar-tr/` | **WTaskbar (TR)** | Windows 10/Vista/XP görev çubuğu + Başlat menüsü | Yerleşik (`tr.lproj`, bu depoda eklendi) |
 | `strata-files/` | **Strata Files** | Hızlı yerel dosya gezgini (Finder alternatifi) | Yerleşik (`tr.lproj`) |
 | `rectangle/` | **Rectangle** | Windows ekran bölme / Snap | Yerleşik (`tr.lproj`) |
-| `alttab/` | **AltTab** | Birebir Windows `Alt+Tab` pencere önizleme | Yerleşik |
 | `maccy/` | **Maccy** | Windows `Win+V` pano geçmişi | Yerleşik (`tr.lproj`) |
 | `linearmouse/` | **LinearMouse** | Harici farede Windows kaydırma ve ivmesiz imleç | Yerleşik (`tr.lproj`) |
 | `keepingyouawake/` | **KeepingYouAwake** | Amphetamine yerine tek tıkla uykuyu engelleme + süre seçimi | Yerleşik (`tr.lproj`) |
@@ -35,7 +34,7 @@ Tek bir aracı kurmak/güncellemek için ilgili klasördeki betiği çalıştır
 ./maccy/install.sh
 ```
 
-> Kurulum sonrası *Sistem Ayarları → Gizlilik ve Güvenlik → Erişilebilirlik* bölümünden kurduğunuz araçlara (`WTaskbar`, `Rectangle`, `AltTab`, `LinearMouse`) izin verin.
+> Kurulum sonrası *Sistem Ayarları → Gizlilik ve Güvenlik → Erişilebilirlik* bölümünden kurduğunuz araçlara (`WTaskbar`, `Rectangle`, `LinearMouse`) izin verin.
 
 ## Tarayıcıdan İndirilen `.dmg` / `.app` için Gatekeeper Açma
 
@@ -49,7 +48,7 @@ xattr -dr com.apple.quarantine /Applications/<Uygulama>.app
 
 ## Yeniden Derlemede Tekrar İzin İstememesi İçin (1 Kez Yapılır)
 
-`Strata Files`, `Rectangle`, `AltTab`, `Maccy`, `LinearMouse` ve `KeepingYouAwake` zaten geliştirici imzalıdır; güncellenince izin sıfırlanmaz.
+`Strata Files`, `Rectangle`, `Maccy`, `LinearMouse` ve `KeepingYouAwake` zaten geliştirici imzalıdır; güncellenince izin sıfırlanmaz.
 
 Yerel derlenen **WTaskbar (TR)** için de izinlerin sıfırlanmaması adına **Anahtar Zinciri Erişimi (Keychain Access)** → *Sertifika Yardımcısı → Sertifika Oluştur…* yolundan:
 - **Ad:** `MacWin Local Dev`
@@ -63,7 +62,6 @@ oluşturmanız yeterlidir. `wtaskbar-tr/scripts/bundle.sh` bu sertifikayı otoma
 - `wtaskbar-tr/`: [opewix/wtaskbar](https://github.com/opewix/wtaskbar) (MIT) üzerine 103 metinlik Türkçe (`tr.lproj/Localizable.strings`) desteği eklenmiştir.
 - [cristipufu/strata-files](https://github.com/cristipufu/strata-files) (MIT)
 - [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) (MIT)
-- [lwouis/alt-tab-macos](https://github.com/lwouis/alt-tab-macos) (GPL-3.0)
 - [p0deje/Maccy](https://github.com/p0deje/Maccy) (MIT)
 - [linearmouse/linearmouse](https://github.com/linearmouse/linearmouse) (MIT)
 - [newmarcel/KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) (MIT)
