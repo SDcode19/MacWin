@@ -48,5 +48,14 @@ defaults write NSGlobalDomain AppleShowAllExtensions -bool true
 # Pencere başlık çubuğuna çift tıklayınca ekranı doldur (Maximize)
 defaults write NSGlobalDomain AppleActionOnDoubleClick -string "Maximize"
 
-echo "✓ Windows görev çubuğu, Finder ve pencere ayarları uygulandı."
+echo "==> Tüm MacWin araçlarında otomatik güncelleme ve çökme raporu ağ çağrıları kapatılıyor..."
+for bid in dev.oleg.wtaskbar dev.strata.app com.knollsoft.Rectangle com.lwouis.alt-tab-macos org.p0deje.Maccy com.lujjjh.LinearMouse info.marcel-dierkes.KeepingYouAwake; do
+    defaults write "$bid" SUEnableAutomaticChecks -bool false
+    defaults write "$bid" SUAutomaticallyUpdate -bool false
+    defaults write "$bid" SUSendProfileInfo -bool false
+done
+defaults write com.lwouis.alt-tab-macos crashPolicy -string "0"
+defaults write com.lwouis.alt-tab-macos updatePolicy -string "0"
+
+echo "✓ Windows görev çubuğu, Finder, pencere ve çevrimdışı gizlilik ayarları uygulandı."
 echo "  (Finder ayarlarının hemen yansıması için: killall Finder)"
