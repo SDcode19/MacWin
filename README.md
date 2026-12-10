@@ -48,6 +48,17 @@ xattr -dr com.apple.quarantine /Applications/<Uygulama>.app
 
 *(Kullanıcı klasörüne kurulduysa `/Applications/` yerine `~/Applications/` yazın.)*
 
+## Yeniden Derlemede Tekrar İzin İstememesi İçin (1 Kez Yapılır)
+
+`Strata Files`, `Rectangle`, `AltTab`, `Maccy`, `LinearMouse` ve `KeepingYouAwake` zaten geliştirici imzalıdır; güncellenince izin sıfırlanmaz.
+
+Yerel derlenen **WTaskbar (TR)** için de izinlerin sıfırlanmaması adına **Anahtar Zinciri Erişimi (Keychain Access)** → *Sertifika Yardımcısı → Sertifika Oluştur…* yolundan:
+- **Ad:** `MacWin Local Dev`
+- **Kimlik Türü:** `Kendinden İmzalı Kök`
+- **Sertifika Türü:** `Kod İmzalama`
+
+oluşturmanız yeterlidir. `wtaskbar-tr/scripts/bundle.sh` bu sertifikayı otomatik algılar ve imzalar.
+
 ## Lisans ve Atıflar
 
 - `wtaskbar-tr/`: [opewix/wtaskbar](https://github.com/opewix/wtaskbar) (MIT) üzerine 103 metinlik Türkçe (`tr.lproj/Localizable.strings`) desteği eklenmiştir.

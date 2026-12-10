@@ -35,6 +35,11 @@ fi
 echo ""
 echo "============================================================"
 echo "  Kurulum tamamlandı!"
-echo "  Not: Sistem Ayarları -> Gizlilik ve Güvenlik -> Erişilebilirlik"
-echo "  bölümünden WTaskbar, Rectangle, AltTab ve LinearMouse izinlerini açın."
+echo "  Not: WTaskbar, Rectangle, AltTab ve LinearMouse için"
+echo "  Erişilebilirlik iznini 1 kez açmanız gerekir."
 echo "============================================================"
+printf "Erişilebilirlik ayar ekranı şimdi açılsın mı? [E/h]: "
+read -r open_acc
+if [[ -z "$open_acc" || "$open_acc" =~ ^[EeYy]$ ]]; then
+    open "x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibility"
+fi

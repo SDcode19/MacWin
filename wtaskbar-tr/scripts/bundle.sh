@@ -39,8 +39,13 @@ cat > "$APP/Contents/Info.plist" <<PLIST
 <key>NSAppleEventsUsageDescription</key><string>WTaskbar просит систему показать окно выключения, перезагрузки или выхода.</string>
 </dict></plist>
 PLIST
-# Подпись без сертификата, но с требованием «этот идентификатор», а не «этот отпечаток сборки»:
-# иначе после каждой пересборки macOS считает программу новой, и выданный ей «Универсальный
-# доступ» молча перестаёт действовать, хотя переключатель в настройках включён.
-codesign --force --sign - -r='designated => identifier "dev.oleg.wtaskbar"' "$APP" >/dev/null
-echo "Готово: $APP"
+# Keychain'de "MacWin Local Dev" (veya MACWIN_SIGN_IDENTITY) varsa onunla imzala;
+# böylece yeniden derlemelerde macOS Erişilebilirlik izni sıfırlanmaz.
+SIGN_ID="${MACWIN_SIGN_IDENTITY:-MacWin Local Dev}"
+if security find-identity -v -p codesigning 2>/dev/null | grep -Fq "\"$SIGN_ID\""; then
+    codesign --force --deep --sign "$SIGN_ID" "$APP" >/dev/null
+    echo "✓ Kalıcı sertifika ile imzalandı: $SIGN_ID ($APP)"
+else
+    codesign --force --sign - -r='designated => identifier "dev.oleg.wtaskbar"' "$APP" >/dev/null
+    echo "✓ Ad-hoc imzalandı ($APP). Yeniden derlemede izin sormaması için Keychain'de '$SIGN_ID' sertifikası oluşturun."
+fi
