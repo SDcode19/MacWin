@@ -91,6 +91,8 @@ final class OptionsWindow: NSObject, NSWindowDelegate {
         stack.addArrangedSubview(header(L.t("Панель задач", "Taskbar")))
         stack.addArrangedSubview(checkbox(L.t("Развёрнутые окна не заходят под панель задач", "Keep maximized windows above the taskbar"),
                                           Settings.fitMaximized) { Settings.fitMaximized = $0 })
+        stack.addArrangedSubview(checkbox(L.t("Показывать панель задач в полноэкранном режиме", "Show taskbar in full screen"),
+                                          Settings.showInFullScreen) { Settings.showInFullScreen = $0 })
         stack.addArrangedSubview(checkbox(L.t("Автоматически скрывать панель задач", "Automatically hide the taskbar"),
                                           Settings.autoHide) { Settings.autoHide = $0 })
         stack.addArrangedSubview(modern(checkbox(L.t("Использовать маленькие кнопки панели задач", "Use small taskbar buttons"),

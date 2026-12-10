@@ -27,6 +27,7 @@
 "In XP and Vista running apps always have labels and pinned ones are shown as Quick Launch icons. There was no search, Task View or date under the clock." = "XP ve Vista temalarında çalışan uygulamalarda her zaman etiket görünür, sabitlenenler Hızlı Başlat simgesi olarak yer alır. Arama, Görev Görünümü ve saat altında tarih bulunmaz.";
 "Taskbar" = "Görev çubuğu";
 "Keep maximized windows above the taskbar" = "Ekranı kaplayan pencereleri görev çubuğunun üstünde tut";
+"Show taskbar in full screen" = "Tam ekranda görev çubuğunu göster";
 "Automatically hide the taskbar" = "Görev çubuğunu otomatik olarak gizle";
 "Use small taskbar buttons" = "Küçük görev çubuğu düğmeleri kullan";
 "Combine taskbar buttons:" = "Görev çubuğu düğmelerini birleştir:";

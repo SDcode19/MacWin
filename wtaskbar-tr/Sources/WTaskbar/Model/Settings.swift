@@ -65,6 +65,12 @@ enum Settings {
         set { store(newValue, "fitMaximized") }
     }
 
+    /// Tam ekran uygulamalarda görev çubuğunu altta sabit göster (varsayılan açık).
+    static var showInFullScreen: Bool {
+        get { bool("showInFullScreen", default: true) }
+        set { store(newValue, "showInFullScreen") }
+    }
+
     static var smallButtons: Bool {
         get { bool("smallButtons", default: false) }
         set { store(newValue, "smallButtons") }

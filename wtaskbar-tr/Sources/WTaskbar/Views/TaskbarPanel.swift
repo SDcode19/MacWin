@@ -15,7 +15,7 @@ final class TaskbarPanel: NSPanel {
         targetScreen = screen
         super.init(contentRect: .zero, styleMask: [.borderless, .nonactivatingPanel], backing: .buffered, defer: false)
         level = NSWindow.Level(rawValue: Int(CGWindowLevelForKey(.dockWindow)))
-        collectionBehavior = [.canJoinAllSpaces, .stationary, .ignoresCycle, .fullScreenNone]
+        collectionBehavior = [.canJoinAllSpaces, .stationary, .ignoresCycle, .fullScreenAuxiliary]
         isFloatingPanel = true
         hidesOnDeactivate = false
         isOpaque = false
@@ -51,7 +51,7 @@ final class TaskbarPanel: NSPanel {
     }
 
     private func updateFullScreen() {
-        let hidden = SpacePin.isFullScreen(targetScreen)
+        let hidden = !Settings.showInFullScreen && SpacePin.isFullScreen(targetScreen)
         guard hidden != hiddenForFullScreen else { return }
         hiddenForFullScreen = hidden
         if hidden { Flyouts.closeAll() }
@@ -79,6 +79,7 @@ final class TaskbarPanel: NSPanel {
             autoHideTimer = nil
             revealed = true
         }
+        updateFullScreen()
         updateFrame(animated: false)
     }
 

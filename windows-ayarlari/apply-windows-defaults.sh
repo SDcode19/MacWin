@@ -8,6 +8,7 @@ echo "==> WTaskbar varsayılan Windows 10 düzeni uygulanıyor..."
 defaults write dev.oleg.wtaskbar theme -string win10
 defaults write dev.oleg.wtaskbar autoHide -bool false
 defaults write dev.oleg.wtaskbar fitMaximized -bool true
+defaults write dev.oleg.wtaskbar showInFullScreen -bool true
 defaults write dev.oleg.wtaskbar smallButtons -bool false
 defaults write dev.oleg.wtaskbar combine -string always
 defaults write dev.oleg.wtaskbar activeClick -string minimize
