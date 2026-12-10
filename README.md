@@ -14,8 +14,10 @@ Her araç kendi klasöründedir; isterseniz tek tek, isterseniz ana kurucuyla he
 | `alttab/` | **AltTab** | Birebir Windows `Alt+Tab` pencere önizleme | Yerleşik |
 | `maccy/` | **Maccy** | Windows `Win+V` pano geçmişi | Yerleşik |
 | `command-x/` | **Command X** | Finder'da gerçek `Cmd+X` dosya kes-yapıştır | Menü aracı |
-| `linearmouse/` | **LinearMouse** | Harici farede Windows kaydırma ve ivmesiz imleç | Yerleşik |
+| `linearmouse/` | **LinearMouse** | Harici farede Windows kaydırma ve ivmesiz imleç | Yerleşik (`tr.lproj`) |
+| `keepingyouawake/` | **KeepingYouAwake** | Amphetamine yerine tek tıkla uykuyu engelleme + süre seçimi | Yerleşik (`tr.lproj`) |
 | `windows-ayarlari/` | **Windows Ayarları** | WTaskbar Win10 düzeni + Finder + başlık çubuğu Doldur | Betik |
+| `i18n-tr/` | **Ortak Türkçe i18n** | Yeni açık kaynak araçları Türkçeleştirmek için sözlük + tarayıcı | `sozluk-tr.json` + `cevir-kontrol.py` |
 
 ## Karantinasız Terminal Kurulumu (Güncelleme Kontrollü)
 
@@ -54,4 +56,5 @@ xattr -dr com.apple.quarantine /Applications/<Uygulama>.app
 - [lwouis/alt-tab-macos](https://github.com/lwouis/alt-tab-macos) (GPL-3.0)
 - [p0deje/Maccy](https://github.com/p0deje/Maccy) (MIT)
 - [linearmouse/linearmouse](https://github.com/linearmouse/linearmouse) (MIT)
+- [newmarcel/KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) (MIT)
 - [Command X](https://sindresorhus.com/command-x) (Sindre Sorhus)

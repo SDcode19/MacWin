@@ -17,6 +17,7 @@ echo "Güncelleme varsa uyarılır; kurulum/güncelleme kararını siz verirsini
 "$ROOT_DIR/maccy/install.sh"
 "$ROOT_DIR/command-x/install.sh"
 "$ROOT_DIR/linearmouse/install.sh"
+"$ROOT_DIR/keepingyouawake/install.sh"
 
 echo ""
 echo "------------------------------------------------------------"

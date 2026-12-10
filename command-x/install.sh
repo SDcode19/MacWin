@@ -5,7 +5,8 @@ ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 source "$ROOT_DIR/lib/common.sh"
 
 PAGE_HTML="$(curl -fsSL "https://sindresorhus.com/command-x")"
-ZIP_URL="$(echo "$PAGE_HTML" | grep -oE 'https://[^"'\'' ]*Command-X-[0-9.]+[^"'\'' ]*\.zip' | head -n 1)"
+ZIP_URL="$(echo "$PAGE_HTML" | grep -oE 'https://www\.dropbox\.com/scl/fi/[^"'\'' ]+' | head -n 1 | sed 's/&amp;/\&/g; s/dl=0/dl=1/g')"
+[[ -n "$ZIP_URL" && "$ZIP_URL" != *"dl=1"* ]] && ZIP_URL="${ZIP_URL}&dl=1"
 LATEST="$(echo "$ZIP_URL" | sed -E 's/.*Command-X-([0-9.]+).*/\1/')"
 
 if [[ -z "$ZIP_URL" ]]; then
