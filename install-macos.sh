@@ -16,6 +16,12 @@ echo "Güncelleme varsa uyarılır; kurulum/güncelleme kararını siz verirsini
 "$ROOT_DIR/maccy/install.sh"
 "$ROOT_DIR/linearmouse/install.sh"
 "$ROOT_DIR/keepingyouawake/install.sh"
+"$ROOT_DIR/swiftquit/install.sh"
+"$ROOT_DIR/finetune/install.sh"
+"$ROOT_DIR/pearcleaner/install.sh"
+"$ROOT_DIR/ice/install.sh"
+"$ROOT_DIR/stats/install.sh"
+"$ROOT_DIR/monitorcontrol/install.sh"
 
 echo ""
 echo "------------------------------------------------------------"

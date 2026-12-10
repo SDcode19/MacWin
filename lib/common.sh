@@ -142,3 +142,32 @@ install_app_from_dmg() {
     rm -rf "$tmp"
     echo "  ✓ Kuruldu: $APP_DIR/$app_name"
 }
+
+# Türkçe Localizable.strings yamasını .app paketine uygula + yeniden imzala
+apply_tr_patch() {
+    local app_name="$1"
+    local strings_file="$2"
+    local app_path="$APP_DIR/$app_name"
+
+    [[ -d "$app_path" && -f "$strings_file" ]] || return 0
+    mkdir -p "$app_path/Contents/Resources/tr.lproj"
+    cp "$strings_file" "$app_path/Contents/Resources/tr.lproj/Localizable.strings"
+
+    local plist="$app_path/Contents/Info.plist"
+    if ! /usr/libexec/PlistBuddy -c "Print :CFBundleLocalizations" "$plist" >/dev/null 2>&1; then
+        /usr/libexec/PlistBuddy -c "Add :CFBundleLocalizations array" "$plist"
+        /usr/libexec/PlistBuddy -c "Add :CFBundleLocalizations:0 string en" "$plist"
+        /usr/libexec/PlistBuddy -c "Add :CFBundleLocalizations:1 string tr" "$plist"
+    elif ! /usr/libexec/PlistBuddy -c "Print :CFBundleLocalizations" "$plist" | grep -q "tr"; then
+        /usr/libexec/PlistBuddy -c "Add :CFBundleLocalizations: string tr" "$plist"
+    fi
+
+    local sign_id="${MACWIN_SIGN_IDENTITY:-MacWin Local Dev}"
+    if security find-identity -v -p codesigning 2>/dev/null | grep -Fq "\"$sign_id\""; then
+        codesign --force --deep --sign "$sign_id" "$app_path" >/dev/null
+    else
+        codesign --force --deep --sign - "$app_path" >/dev/null
+    fi
+    xattr -dr com.apple.quarantine "$app_path" 2>/dev/null || true
+    codesign --verify --deep --strict "$app_path" && echo "  ✓ Türkçe yama uygulandı ve imzalandı ($app_name)."
+}

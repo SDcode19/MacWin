@@ -14,6 +14,12 @@ Her araç kendi klasöründedir; isterseniz tek tek, isterseniz ana kurucuyla he
 | `maccy/` | **Maccy** | Windows `Win+V` pano geçmişi | Yerleşik (`tr.lproj`) |
 | `linearmouse/` | **LinearMouse** | Harici farede Windows kaydırma ve ivmesiz imleç | Yerleşik (`tr.lproj`) |
 | `keepingyouawake/` | **KeepingYouAwake** | Amphetamine yerine tek tıkla uykuyu engelleme + süre seçimi | Yerleşik (`tr.lproj`) |
+| `swiftquit/` | **Swift Quit** | Kırmızı `X` ile son pencere kapanınca uygulamayı gerçekten kapatma | TR Yama (`tr.lproj`, bu depoda) |
+| `finetune/` | **FineTune** | Windows Ses Karıştırıcısı (uygulama bazlı ses kontrolü) | TR Yama (`tr.lproj`, bu depoda) |
+| `pearcleaner/` | **Pearcleaner** | Program Ekle/Kaldır benzeri temiz uygulama kaldırıcı | Yerleşik (`tr`) |
+| `ice/` | **Ice** | Windows sistem tepsisi (`^`) benzeri menü çubuğu yöneticisi | TR Yama (`tr.lproj`, bu depoda) |
+| `stats/` | **Stats** | Görev Yöneticisi özeti (canlı CPU, RAM, Disk, Ağ, Pil) | Yerleşik (`tr.lproj`) |
+| `monitorcontrol/` | **MonitorControl** | Harici monitör parlaklık ve ses kontrolü | Yerleşik (`tr.lproj`) |
 | `windows-ayarlari/` | **Windows Ayarları** | WTaskbar Win10 düzeni + Finder + başlık çubuğu Doldur | Betik |
 | `i18n-tr/` | **Ortak Türkçe i18n** | Yeni açık kaynak araçları Türkçeleştirmek için sözlük + tarayıcı | `sozluk-tr.json` + `cevir-kontrol.py` |
 
@@ -65,3 +71,9 @@ oluşturmanız yeterlidir. `wtaskbar-tr/scripts/bundle.sh` bu sertifikayı otoma
 - [p0deje/Maccy](https://github.com/p0deje/Maccy) (MIT)
 - [linearmouse/linearmouse](https://github.com/linearmouse/linearmouse) (MIT)
 - [newmarcel/KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) (MIT)
+- [onebadidea/swiftquit](https://github.com/onebadidea/swiftquit) (MIT)
+- [ronitsingh10/FineTune](https://github.com/ronitsingh10/FineTune) (MIT)
+- [alienator88/Pearcleaner](https://github.com/alienator88/Pearcleaner) (Apache-2.0)
+- [jordanbaird/Ice](https://github.com/jordanbaird/Ice) (MIT)
+- [exelban/stats](https://github.com/exelban/stats) (MIT)
+- [MonitorControl/MonitorControl](https://github.com/MonitorControl/MonitorControl) (MIT)
